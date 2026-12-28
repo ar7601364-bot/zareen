@@ -1,0 +1,6 @@
+{
+  "name": "Zareen — Unstitched & Traditional Apparel",
+  "description": "A dark high-fashion editorial e-commerce storefront for unstitched fabrics and traditional attire with Cash on Delivery checkout, wishlist, coupons, customer order history, and an admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
